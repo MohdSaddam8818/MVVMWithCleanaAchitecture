@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "June22"
+rootProject.name = "July3"
 include(":app")
  

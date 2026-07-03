@@ -1,1 +1,0 @@
-# ProjectStanderCodeWithMVVM_CleanaAchitecture
